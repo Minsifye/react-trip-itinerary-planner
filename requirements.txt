@@ -1,0 +1,7 @@
+openai
+pydantic
+pandas
+python-dotenv
+json-repair
+numexpr
+jupyterlab
