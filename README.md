@@ -216,6 +216,8 @@ Improvements for a real application:
 ```
 react-trip-itinerary-planner/
 ├── README.md
+├── LICENSE
+├── .gitignore
 ├── requirements.txt
 ├── project_starter.ipynb    # the full project: models, agents, evals, tools, revision loop
 └── project_lib.py           # helpers: ChatAgent, mocked weather/activity APIs, narration
@@ -227,4 +229,4 @@ This project is part of my learning of **Agentic AI** through the **Udacity Agen
 
 ## License
 
-For educational purposes.
+Released under the MIT License (see [LICENSE](LICENSE)). Built for educational purposes.
